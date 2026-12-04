@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/0009-palindrome-number) |
 | [0412-fizz-buzz](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/0412-fizz-buzz) |
 | [1512-number-of-good-pairs](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/1512-number-of-good-pairs) |
 ## Counting
