@@ -12,9 +12,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/0412-fizz-buzz) |
 | [1512-number-of-good-pairs](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/1512-number-of-good-pairs) |
 ## Counting
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/1512-number-of-good-pairs) |
+## String
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/0412-fizz-buzz) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
