@@ -1,0 +1,8 @@
+class Solution(object):
+    def findNumbers(self, nums):
+        c=0
+        for i in range(len(nums)):
+            if len(str(nums[i])) %2==0:
+                c=c+1
+        return c
+        
