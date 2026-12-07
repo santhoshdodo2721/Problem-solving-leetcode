@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/1512-number-of-good-pairs) |
+| [1920-build-array-from-permutation](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/1920-build-array-from-permutation) |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/3079-find-the-sum-of-encrypted-integers) |
 ## Hash Table
 |  |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/0412-fizz-buzz) |
 | [1518-water-bottles](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/1688-count-of-matches-in-tournament) |
+| [1920-build-array-from-permutation](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/1920-build-array-from-permutation) |
 ## Number Theory
 |  |
 | ------- |
