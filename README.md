@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/1512-number-of-good-pairs) |
 | [1518-water-bottles](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/1688-count-of-matches-in-tournament) |
+| [2469-convert-the-temperature](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/3079-find-the-sum-of-encrypted-integers) |
 ## Counting
