@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/1512-number-of-good-pairs) |
+| [3079-find-the-sum-of-encrypted-integers](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/3079-find-the-sum-of-encrypted-integers) |
 ## Hash Table
 |  |
 | ------- |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/0412-fizz-buzz) |
 | [1512-number-of-good-pairs](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/1512-number-of-good-pairs) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [3079-find-the-sum-of-encrypted-integers](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/3079-find-the-sum-of-encrypted-integers) |
 ## Counting
 |  |
 | ------- |
