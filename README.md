@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/1512-number-of-good-pairs) |
@@ -53,4 +54,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/1480-running-sum-of-1d-array) |
+## Binary Search
+|  |
+| ------- |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 <!---LeetCode Topics End-->
