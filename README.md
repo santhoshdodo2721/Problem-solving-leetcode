@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/0001-two-sum) |
+| [0205-isomorphic-strings](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/0205-isomorphic-strings) |
 | [1512-number-of-good-pairs](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/1512-number-of-good-pairs) |
 ## Math
 |  |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/0205-isomorphic-strings) |
 | [0412-fizz-buzz](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/0412-fizz-buzz) |
 ## Simulation
 |  |
