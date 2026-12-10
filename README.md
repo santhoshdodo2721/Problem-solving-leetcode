@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/0001-two-sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/0035-search-insert-position) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -62,4 +63,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/0035-search-insert-position) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
+## Two Pointers
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/santhoshdodo2721/Problem-solving-leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 <!---LeetCode Topics End-->
